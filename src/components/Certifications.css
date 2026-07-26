@@ -1,0 +1,77 @@
+.certs-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+}
+
+.cert-highlights {
+  padding: 2rem;
+}
+
+.cert-highlights h3 {
+  color: var(--accent-purple);
+  margin-bottom: 1.5rem;
+  font-size: 1.25rem;
+}
+
+.achievement {
+  margin-bottom: 2rem;
+}
+
+.achievement:last-child {
+  margin-bottom: 0;
+}
+
+.achievement h4 {
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.achievement p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.course-card {
+  padding: 1.5rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.course-icon {
+  font-size: 1.5rem;
+}
+
+.course-info h4 {
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+  line-height: 1.4;
+}
+
+.course-info p {
+  color: var(--accent-blue);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+@media (max-width: 992px) {
+  .certs-container {
+    grid-template-columns: 1fr;
+  }
+}
